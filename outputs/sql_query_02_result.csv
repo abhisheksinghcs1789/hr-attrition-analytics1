@@ -1,0 +1,6 @@
+department,headcount,attrited,attrition_rate_pct,risk_rank
+Sales,443,161,36.34,1
+Finance,177,61,34.46,2
+Operations,300,99,33.0,3
+R&D,470,152,32.34,4
+HR,110,33,30.0,5

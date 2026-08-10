@@ -1,0 +1,6 @@
+department,headcount,attrition_rate_pct,size_rank
+R&D,470,32.34,1
+Sales,443,36.34,2
+Operations,300,33.0,3
+Finance,177,34.46,4
+HR,110,30.0,5

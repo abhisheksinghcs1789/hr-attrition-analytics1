@@ -1,0 +1,14 @@
+department,job_role,headcount,attrited,attrition_rate_pct
+Sales,Sales Manager,67,26,38.81
+Sales,Sales Executive,278,103,37.05
+Operations,Logistics Coordinator,82,30,36.59
+Finance,Financial Analyst,127,46,36.22
+HR,HR Manager,36,13,36.11
+R&D,Research Scientist,272,93,34.19
+Operations,Ops Executive,158,53,33.54
+Sales,Account Manager,98,32,32.65
+R&D,Data Analyst,134,41,30.6
+Finance,Finance Manager,50,15,30.0
+R&D,R&D Manager,64,18,28.13
+HR,HR Executive,74,20,27.03
+Operations,Ops Manager,60,16,26.67

@@ -1,0 +1,18 @@
+HR Attrition — Statistical Test Results
+==================================================
+
+Chi-square: Overtime vs Attrition
+  statistic = 61.9541, p-value = 0.000000  -> SIGNIFICANT (p < 0.05)
+
+Chi-square: Department vs Attrition
+  statistic = 2.5579, p-value = 0.634297  -> not significant (p >= 0.05)
+
+t-test: Monthly Income (Left vs Stayed)
+  statistic = -2.9682, p-value = 0.003071  -> SIGNIFICANT (p < 0.05)
+
+t-test: Distance From Home (Left vs Stayed)
+  statistic = 4.1772, p-value = 0.000032  -> SIGNIFICANT (p < 0.05)
+
+ANOVA: Monthly Income across Departments
+  statistic = 0.7452, p-value = 0.561238  -> not significant (p >= 0.05)
+
